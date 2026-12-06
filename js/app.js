@@ -5,9 +5,9 @@
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.documentElement.classList.add("js");
 
-  const PRICE = 12900;
+  const PRICE = 5900;
   const COLORS = { graphite: "Графит", sand: "Песок", forest: "Хвоя" };
-  const rub = (n) => n.toLocaleString("ru-RU").replace(/ |,/g, " ") + " ₽";
+  const rub = (n) => n.toLocaleString("ru-RU").replace(/ |,/g, " ") + " ₴";
 
   /* ---------- header ---------- */
   const header = $("[data-header]");
@@ -239,7 +239,7 @@
     e.preventDefault();
     let firstBad = null;
     $$(".field input", form).forEach((inp) => {
-      const bad = !inp.value.trim() || (inp.name === "phone" && inp.value.replace(/\D/g, "").length < 10);
+      const bad = !inp.value.trim() || (inp.name === "phone" && inp.value.replace(/\D/g, "").length < 12);
       inp.closest(".field").classList.toggle("is-bad", bad);
       if (bad && !firstBad) firstBad = inp;
     });
@@ -250,15 +250,17 @@
     form.hidden = true; done.hidden = false;
     $("button", done).focus();
   });
-  // light phone mask: +7 900 000-00-00
+  // light phone mask: +380 50 000-00-00
   form.elements.phone.addEventListener("input", (e) => {
     let d = e.target.value.replace(/\D/g, "");
     if (!d) { e.target.value = ""; return; }
-    if (d[0] === "8") d = "7" + d.slice(1);
-    if (d[0] !== "7") d = "7" + d;
-    d = d.slice(0, 11);
-    const p = [d.slice(1, 4), d.slice(4, 7), d.slice(7, 9), d.slice(9, 11)];
-    e.target.value = "+7" + (p[0] ? " " + p[0] : "") + (p[1] ? " " + p[1] : "") + (p[2] ? "-" + p[2] : "") + (p[3] ? "-" + p[3] : "");
+    if (d.length < 3 && "380".startsWith(d)) { e.target.value = "+" + d; return; }
+    if (d.startsWith("380")) d = d.slice(3);
+    else if (d.startsWith("80")) d = d.slice(2);
+    else if (d.startsWith("0")) d = d.slice(1);
+    d = d.slice(0, 9);
+    const p = [d.slice(0, 2), d.slice(2, 5), d.slice(5, 7), d.slice(7, 9)];
+    e.target.value = "+380" + (p[0] ? " " + p[0] : "") + (p[1] ? " " + p[1] : "") + (p[2] ? "-" + p[2] : "") + (p[3] ? "-" + p[3] : "");
   });
   renderSum();
 
