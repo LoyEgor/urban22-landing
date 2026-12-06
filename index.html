@@ -2,243 +2,607 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="description" content="Городской рюкзак Urban 22 L: 22 л, отсек для ноутбука 16″, защита от дождя, гарантия 3 года.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Городской рюкзак Urban 22 L</title>
-<style>
-  :root { --ink:#1d1f24; --muted:#6b6f78; --bg:#f7f4ef; --card:#ffffff; --accent:#ff6b1a; --line:#e6e1d8; }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
-  img { display: block; width: 100%; height: auto; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-  section { padding: 96px 0; }
-  .eyebrow { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 12px; }
-  h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.05; letter-spacing: -.02em; }
-  h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.12; letter-spacing: -.01em; margin-bottom: 16px; }
-  .lead { font-size: 19px; color: var(--muted); max-width: 560px; }
-  .btn { display: inline-block; margin-top: 32px; background: var(--ink); color: #fff; padding: 16px 28px; border-radius: 999px; text-decoration: none; font-weight: 600; }
-  .btn:hover { background: var(--accent); }
-
-  /* hero */
-  .hero { padding: 72px 0 40px; }
-  .hero-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
-  .hero-img { border-radius: 28px; overflow: hidden; aspect-ratio: 16/9; }
-  .hero-img img { height: 100%; object-fit: cover; }
-  .price { margin-top: 28px; font-size: 28px; font-weight: 700; }
-  .price small { font-size: 15px; color: var(--muted); font-weight: 400; margin-left: 8px; }
-  .nav { display: flex; gap: 24px; font-size: 15px; padding: 24px 0; }
-  .nav a { color: var(--ink); text-decoration: none; }
-  .nav a:hover { color: var(--accent); }
-
-  /* 1. advantages */
-  .adv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 48px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
-  .icon { width: 44px; height: 44px; border-radius: 12px; background: #fff0e6; color: var(--accent); display: grid; place-items: center; font-weight: 700; margin-bottom: 18px; }
-  .card h3 { font-size: 18px; margin-bottom: 8px; }
-  .card p { color: var(--muted); font-size: 15px; }
-  .stat { font-size: 40px; font-weight: 700; letter-spacing: -.02em; }
-
-  /* 2. features */
-  .features { background: var(--ink); color: #fff; }
-  .features .eyebrow { color: #ffa167; }
-  .features .lead { color: #aab0ba; }
-  .feat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-  .feat-img { border-radius: 24px; overflow: hidden; }
-  .feat-list { list-style: none; display: grid; gap: 22px; }
-  .feat-list li { border-top: 1px solid #343842; padding-top: 18px; }
-  .feat-list strong { display: block; font-size: 18px; margin-bottom: 4px; }
-  .feat-list span { color: #aab0ba; font-size: 15px; }
-
-  /* 3. reviews */
-  .rev-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
-  .review { background: var(--card); border-radius: 20px; padding: 28px; border: 1px solid var(--line); display: flex; flex-direction: column; gap: 18px; }
-  .stars { color: var(--accent); letter-spacing: 3px; font-size: 16px; }
-  .review blockquote { font-size: 16px; }
-  .author { display: flex; align-items: center; gap: 12px; margin-top: auto; }
-  .avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 14px; }
-  .author b { display: block; font-size: 15px; }
-  .author small { color: var(--muted); font-size: 13px; }
-  .rating-summary { margin-top: 36px; display: flex; gap: 12px; align-items: baseline; color: var(--muted); }
-  .rating-summary b { font-size: 32px; color: var(--ink); }
-
-  /* 4. photos */
-  .gallery { display: grid; grid-template-columns: 1.2fr 1fr 1fr; grid-template-rows: auto auto; gap: 16px; margin-top: 48px; }
-  .gallery figure { border-radius: 22px; overflow: hidden; background: #ece7de; }
-  .gallery .tall { grid-row: span 2; }
-  .gallery .wide { grid-column: span 2; }
-  .gallery figcaption { padding: 14px 18px; font-size: 14px; color: var(--muted); background: #fff; }
-  .gallery figure img { height: 100%; object-fit: cover; }
-
-  .btn-small { margin-top: 0; padding: 10px 18px; font-size: 14px; background: var(--accent); }
-  .nav { align-items: center; }
-  .nav .btn-small { margin-left: auto; }
-  .compare { margin-top: 40px; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: #fff; }
-  .crow { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 16px; padding: 18px 24px; border-top: 1px solid var(--line); font-size: 15px; }
-  .crow:first-child { border-top: none; }
-  .crow.head { font-weight: 700; background: #faf7f2; }
-  .crow div:nth-child(2) { color: var(--ink); font-weight: 600; }
-  .crow div:nth-child(3) { color: var(--muted); }
-  details { border-top: 1px solid var(--line); padding: 20px 0; }
-  details summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; }
-  details p { color: var(--muted); margin-top: 10px; }
-  .sticky-buy { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--line); padding: 12px 16px; display: none; justify-content: space-between; align-items: center; gap: 12px; z-index: 10; }
-  .sticky-buy b { font-size: 18px; }
-  .sticky-buy .btn { margin-top: 0; padding: 12px 20px; }
-  @media (max-width: 880px) { .sticky-buy { display: flex; } .nav .btn-small { display: none; } }
-  .cta { text-align: center; }
-  .cta .lead { margin: 0 auto; }
-  footer { padding: 40px 0; color: var(--muted); font-size: 14px; text-align: center; border-top: 1px solid var(--line); }
-
-  @media (max-width: 880px) {
-    .hero-grid, .feat-grid { grid-template-columns: 1fr; gap: 32px; }
-    .adv-grid, .rev-grid { grid-template-columns: 1fr 1fr; }
-    .gallery { grid-template-columns: 1fr 1fr; }
-    .crow { grid-template-columns: 1fr; gap: 4px; }
-    .nav { flex-wrap: wrap; gap: 14px; }
-    .gallery .tall { grid-row: auto; }
-    .gallery .wide { grid-column: span 2; }
-    section { padding: 64px 0; }
-  }
-  @media (max-width: 560px) {
-    .adv-grid, .rev-grid, .gallery { grid-template-columns: 1fr; }
-    .gallery .wide { grid-column: auto; }
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>STOIK One — городской рюкзак 24 л, который стоит на своём</title>
+<meta name="description" content="STOIK One: рюкзак 24 л для города и коротких поездок. Сам стоит на полу, раскрывается на 180°, отдаёт ноутбук через боковую молнию и держит ливень. 100 дней на возврат, ремонт бесплатно.">
+<meta property="og:title" content="STOIK One — рюкзак, который стоит на своём">
+<meta property="og:description" content="24 литра. Сам стоит на полу, раскрывается на 180°, держит ливень. 100 дней на возврат.">
+<meta property="og:image" content="img/cta.webp">
+<meta property="og:type" content="product">
+<meta name="theme-color" content="#f2efe9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23131313'/%3E%3Crect x='20' y='18' width='24' height='32' rx='7' fill='none' stroke='%23f2efe9' stroke-width='4'/%3E%3Cpath d='M27 18v-3a5 5 0 0 1 10 0v3' fill='none' stroke='%23ff5b14' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero-graphite.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<div class="wrap nav">
-  <strong>URBAN 22</strong>
-  <a href="#advantages">Преимущества</a>
-  <a href="#features">Фишки</a>
-  <a href="#reviews">Отзывы</a>
-  <a href="#photos">Фото</a>
-  <a href="#compare">Сравнение</a>
-  <a class="btn btn-small" href="#">Купить сейчас · 8 990 ₽</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z" fill="currentColor"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8zM6.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M4 9h11a5 5 0 0 1 0 10H8M4 9l4-4M4 9l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 5.5a4.5 4.5 0 0 0-5.9 5.9L3 17l4 4 5.6-5.6a4.5 4.5 0 0 0 5.9-5.9l-3 3-2.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.9-8 9-4.800-1.100-8-4.500-8-9V6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.500 12l2.500 2.500 4.500-4.500" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip" href="#main">К содержанию</a>
+
+<div class="topbar">
+  <div class="topbar__track">
+    <span>Бесплатная доставка по России</span><i></i>
+    <span>100 дней на возврат, даже если уже носили</span><i></i>
+    <span>Ремонт бесплатно — всегда</span><i></i>
+    <span>Оплата частями: 4 × 3 225 ₽</span><i></i>
+    <span aria-hidden="true">Бесплатная доставка по России</span><i></i>
+    <span aria-hidden="true">100 дней на возврат, даже если уже носили</span><i></i>
+    <span aria-hidden="true">Ремонт бесплатно — всегда</span><i></i>
+    <span aria-hidden="true">Оплата частями: 4 × 3 225 ₽</span><i></i>
+  </div>
 </div>
 
-<header class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow">Городской рюкзак · 22 л</div>
-      <h1>Один рюкзак на работу, спортзал и поездки</h1>
-      <p class="lead" style="margin-top:20px">Водоотталкивающий нейлон, отсек для ноутбука 16″ и карман, который открывается, даже когда рюкзак на спине.</p>
-      <div class="price">8 990 ₽ <small>или 2 996 ₽ × 3 без переплат</small></div>
-      <p style="margin-top:20px;color:var(--muted);font-size:15px">✓ Бесплатная доставка от 3 000 ₽ · ✓ Возврат 30 дней · ✓ Гарантия 3 года</p>
-      <a class="btn" href="#">Купить сейчас</a>
+<header class="header" data-header>
+  <div class="header__in">
+    <a class="logo" href="#top" aria-label="STOIK — на главную">STOIK<sup>®</sup></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#benefits">Преимущества</a>
+      <a href="#features">Фишки</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#gallery">Фото</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <div class="header__buy">
+      <span class="header__price">12 900 ₽</span>
+      <button class="btn btn--accent btn--sm" data-buy>Купить сейчас</button>
     </div>
-    <div class="hero-img"><img src="assets/hero.png" alt="Рюкзак Urban 22 L на каменном выступе на закате"></div>
   </div>
 </header>
 
-<section id="advantages">
-  <div class="wrap">
-    <div class="eyebrow">Преимущества</div>
-    <h2>Почему это рюкзак, который не хочется менять</h2>
-    <p class="lead">Собран под реальный день: метро, офис, тренировка, вечер. Ничего лишнего.</p>
-    <div class="adv-grid">
-      <div class="card"><div class="icon">1</div><div class="stat">22 л</div><h3>Объём без перегруза</h3><p>Хватает на ноутбук, сменку и ланч, но спина не устает.</p></div>
-      <div class="card"><div class="icon">2</div><div class="stat">IPX4</div><h3>Защита от дождя</h3><p>Нейлон с водоотталкивающей пропиткой и герметичная подкладка.</p></div>
-      <div class="card"><div class="icon">3</div><div class="stat">600 г</div><h3>Лёгкий вес</h3><p>Вес пустого рюкзака меньше, чем у большинства аналогов.</p></div>
-      <div class="card"><div class="icon">4</div><div class="stat">3 года</div><h3>Гарантия на швы и молнии</h3><p>Если что-то разойдётся или сломается, заменим без вопросов.</p></div>
-    </div>
-  </div>
-</section>
+<main id="main">
 
-<section id="features" class="features">
-  <div class="wrap feat-grid">
-    <div class="feat-img"><img src="assets/detail.png" alt="Открытый передний карман рюкзака с отсеком для ноутбука"></div>
-    <div>
-      <div class="eyebrow">Основные фишки</div>
-      <h2>Продумано до мелочей</h2>
-      <ul class="feat-list">
-        <li><strong>Отсек для ноутбука 16″ с мягкой подкладкой</strong><span>Фиксирует ноутбук и не даёт ему болтаться при ходьбе.</span></li>
-        <li><strong>Молния с оранжевым язычком</strong><span>Открывается одной рукой, даже с кофе в другой.</span></li>
-        <li><strong>Боковой карман под бутылку</strong><span>Достаёте воду на ходу, не снимая рюкзак.</span></li>
-        <li><strong>Сетчатая спинка и мягкие лямки</strong><span>Вентиляция по спине и равномерная нагрузка на плечи.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" data-hero>
+  <div class="hero__in">
+    <div class="hero__copy">
+      <a class="rating-pill" href="#reviews">
+        <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <b>4,9</b> · 318 отзывов
+      </a>
+      <h1>Рюкзак, который <em>стоит</em> на&nbsp;своём</h1>
+      <p class="hero__lead">STOIK One — 24 литра для города и коротких поездок. Сам стоит на полу, раскрывается как чемодан, отдаёт ноутбук за две секунды и спокойно переживает ливень.</p>
 
-<section id="reviews">
-  <div class="wrap">
-    <div class="eyebrow">Отзывы</div>
-    <h2>Говорят те, кто носит каждый день</h2>
-    <div class="rev-grid">
-      <div class="review">
-        <div class="stars">★★★★★</div>
-        <blockquote>«Ношу на работу полтора года. Ноутбук ни разу не стукнулся, ткань выглядит как в первый день.»</blockquote>
-        <div class="author"><div class="avatar" style="background:#3b5b8c">АК</div><div><b>Анна К.</b><small>Проверенная покупка</small></div></div>
-      </div>
-      <div class="review">
-        <div class="stars">★★★★★</div>
-        <blockquote>«Брал под тренировки и поездки. Влезает спортивная форма, полотенце и термос. Лямки не давят.»</blockquote>
-        <div class="author"><div class="avatar" style="background:#8c5b3b">МС</div><div><b>Максим С.</b><small>Проверенная покупка</small></div></div>
-      </div>
-      <div class="review">
-        <div class="stars">★★★★☆</div>
-        <blockquote>«Нравится, что он не выглядит как рюкзак школьника. Минус: карманов могло бы быть на один больше.»</blockquote>
-        <div class="author"><div class="avatar" style="background:#5b8c6a">ДР</div><div><b>Дарья Р.</b><small>Проверенная покупка</small></div></div>
+      <div class="hero__buybox">
+        <div class="swatches" role="radiogroup" aria-label="Цвет">
+          <button class="swatch is-on" role="radio" aria-checked="true" data-color="graphite" style="--sw:#2b2b2d" aria-label="Графит"></button>
+          <button class="swatch" role="radio" aria-checked="false" data-color="sand" style="--sw:#c9b89b" aria-label="Песок"></button>
+          <button class="swatch" role="radio" aria-checked="false" data-color="forest" style="--sw:#3d4a3a" aria-label="Хвоя"></button>
+          <span class="swatches__label">Цвет: <b data-color-name>Графит</b></span>
+        </div>
+        <div class="hero__cta">
+          <button class="btn btn--accent btn--lg" data-buy>
+            <span>Купить сейчас</span><span class="btn__sep"></span><span>12 900 ₽</span>
+            <svg class="btn__arrow"><use href="#i-arrow"/></svg>
+          </button>
+          <p class="hero__split">или 4 платежа по <b>3 225 ₽</b> без переплат</p>
+        </div>
+        <ul class="hero__trust">
+          <li><svg><use href="#i-truck"/></svg>Доставка 1–3 дня, бесплатно</li>
+          <li><svg><use href="#i-return"/></svg>100 дней на возврат</li>
+          <li><svg><use href="#i-wrench"/></svg>Ремонт бесплатно всегда</li>
+        </ul>
       </div>
     </div>
-    <div class="rating-summary"><b>4.9</b> средняя оценка · 1 240 отзывов</div>
+
+    <div class="hero__stage">
+      <div class="hero__word" aria-hidden="true">STOIK</div>
+      <div class="hero__halo" aria-hidden="true"></div>
+      <div class="hero__product" data-parallax>
+        <img class="hero__img is-on" data-hero-img="graphite" src="img/hero-graphite.webp" alt="Рюкзак STOIK One, цвет графит" width="1100" height="1100" fetchpriority="high">
+        <img class="hero__img" data-hero-img="sand" src="img/hero-sand.webp" alt="Рюкзак STOIK One, цвет песок" width="1100" height="1100" loading="lazy">
+        <img class="hero__img" data-hero-img="forest" src="img/hero-forest.webp" alt="Рюкзак STOIK One, цвет хвоя" width="1100" height="1100" loading="lazy">
+        <div class="hero__shadow" aria-hidden="true"></div>
+
+        <button class="spot spot--loop" style="--x:49.5%;--y:5.5%" aria-label="Петля, за которую удобно брать"><span class="spot__dot"></span><span class="spot__tip spot__tip--l"><b>Яркая петля</b>Находится на ощупь в любой сумке и багажнике</span></button>
+        <button class="spot" style="--x:70.5%;--y:42%" aria-label="Боковой доступ к ноутбуку"><span class="spot__dot"></span><span class="spot__tip"><b>Боковая молния</b>Ноутбук достаётся, не снимая рюкзак</span></button>
+        <button class="spot" style="--x:37%;--y:31.5%" aria-label="Влагозащитная молния"><span class="spot__dot"></span><span class="spot__tip spot__tip--l"><b>Проклеенная молния</b>Вода скатывается, а не просачивается</span></button>
+        <button class="spot" style="--x:46%;--y:94%" aria-label="Каркасное дно"><span class="spot__dot"></span><span class="spot__tip"><b>Каркасное дно</b>Стоит сам и не пачкает ткань</span></button>
+      </div>
+    </div>
   </div>
+
+  <dl class="hero__facts">
+    <div><dt>Объём</dt><dd>24 л</dd></div>
+    <div><dt>Вес</dt><dd>980 г</dd></div>
+    <div><dt>Ноутбук</dt><dd>до 16″</dd></div>
+    <div><dt>Размеры</dt><dd>46 × 30 × 16 см</dd></div>
+    <div><dt>Гарантия</dt><dd>10 лет</dd></div>
+  </dl>
 </section>
 
-<section id="photos">
+<!-- ================= 01 BENEFITS ================= -->
+<section class="section" id="benefits">
   <div class="wrap">
-    <div class="eyebrow">Фото</div>
-    <h2>Как выглядит в жизни</h2>
-    <div class="gallery">
-      <figure class="tall"><img src="assets/lifestyle.png" alt="Рюкзак на девушке на городской улице"><figcaption>В городе</figcaption></figure>
-      <figure><img src="assets/review-1.png" alt="Рюкзак у скамейки в парке" style="aspect-ratio:1/1"><figcaption>Фото покупателя · парк</figcaption></figure>
-      <figure><img src="assets/review-2.png" alt="Рюкзак в поезде у окна" style="aspect-ratio:1/1"><figcaption>Фото покупателя · поезд</figcaption></figure>
-      <figure class="wide"><img src="assets/detail.png" alt="Открытый карман с отсеком для ноутбука"><figcaption>Внутри: отсек для ноутбука и органайзер</figcaption></figure>
+    <header class="shead">
+      <span class="shead__n">01</span>
+      <div>
+        <p class="eyebrow">Преимущества</p>
+        <h2>Один рюкзак вместо трёх: для&nbsp;офиса, зала и&nbsp;самолёта</h2>
+      </div>
+      <p class="shead__lead">Мы два года носили прототипы сами и убирали всё, что раздражает в обычных рюкзаках. Вот что получилось.</p>
+    </header>
+
+    <div class="bento">
+      <article class="tile tile--photo tile--a" data-reveal>
+        <img src="img/feat-rain.webp" alt="Капли дождя скатываются с ткани рюкзака" loading="lazy">
+        <div class="tile__body">
+          <span class="chip chip--glass">Баллистический нейлон 1050D</span>
+          <h3>Ливень — не повод бежать под&nbsp;козырёк</h3>
+          <p>Ткань с водоотталкивающей пропиткой и проклеенные молнии: вода собирается в капли и скатывается. 40 минут под проливным дождём — внутри сухо.</p>
+        </div>
+      </article>
+
+      <article class="tile tile--num tile--b" data-reveal>
+        <div class="num"><span data-count="980">980</span><small>граммов</small></div>
+        <h3>Лёгкий, хотя держит форму</h3>
+        <p>На 200–400 г легче рюкзаков с жёстким каркасом. Разницу чувствуют плечи к вечеру.</p>
+      </article>
+
+      <article class="tile tile--photo tile--c" data-reveal>
+        <img src="img/gal-straps.webp" alt="Анатомические лямки и нагрудный ремень рюкзака" loading="lazy">
+        <div class="tile__body">
+          <h3>Спина не мокнет, плечи не ноют</h3>
+          <p>Лямки по форме плеч, сетка с воздушными каналами и нагрудный ремень на магнитной пряжке.</p>
+        </div>
+      </article>
+
+      <article class="tile tile--dark tile--d" data-reveal>
+        <div class="num num--accent"><span>∞</span></div>
+        <h3>Чиним бесплатно. Всегда</h3>
+        <p>Оторвалась стропа через пять лет? Присылайте — починим и вернём за наш счёт. Так не делает почти никто, потому что почти никто не уверен в своих швах.</p>
+      </article>
+
+      <article class="tile tile--photo tile--e" data-reveal>
+        <img src="img/rev-plane.webp" alt="Рюкзак помещается под кресло в самолёте" loading="lazy">
+        <div class="tile__body">
+          <span class="chip chip--glass">46 × 30 × 16 см</span>
+          <h3>Ручная кладь без доплат</h3>
+          <p>Встаёт под кресло впереди. Багаж на выходные — без стойки регистрации.</p>
+        </div>
+      </article>
+
+      <article class="tile tile--accent tile--f" data-reveal>
+        <div class="num"><span data-count="100">100</span><small>дней</small></div>
+        <h3>Носите. Не понравится — вернём деньги</h3>
+        <p>Не «примерьте дома», а поживите с ним три месяца. Возврат принимаем даже после носки.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="compare">
+<!-- ================= 02 FEATURES ================= -->
+<section class="section section--dark" id="features">
   <div class="wrap">
-    <div class="eyebrow">Почему Urban 22, а не другой рюкзак</div>
-    <h2>Что отличает нас от типичных городских рюкзаков</h2>
-    <div class="compare">
-      <div class="crow head"><div></div><div>Urban 22</div><div>Обычный рюкзак за 6–9 тыс.</div></div>
-      <div class="crow"><div>Отсек для ноутбука</div><div>✓ 16″, с амортизацией и фиксацией</div><div>Тонкий карман без фиксации</div></div>
-      <div class="crow"><div>Защита от дождя</div><div>✓ Водоотталкивающий нейлон, герметичная подкладка</div><div>Пропитка стирается за сезон</div></div>
-      <div class="crow"><div>Вес</div><div>✓ 600 г</div><div>800–1 100 г</div></div>
-      <div class="crow"><div>Гарантия</div><div>✓ 3 года на швы и молнии</div><div>6–12 месяцев</div></div>
-      <div class="crow"><div>Возврат</div><div>✓ 30 дней, без вопросов</div><div>Часто только по браку</div></div>
+    <header class="shead">
+      <span class="shead__n">02</span>
+      <div>
+        <p class="eyebrow">Основные фишки</p>
+        <h2>Четыре вещи, которых нет у&nbsp;обычных рюкзаков</h2>
+      </div>
+      <p class="shead__lead">Каждая решает конкретную ежедневную неприятность. Ни одной — «для красоты».</p>
+    </header>
+
+    <div class="story" data-story>
+      <div class="story__media">
+        <div class="story__frame">
+          <img class="is-on" data-story-img="0" src="img/feat-stand.webp" alt="Рюкзак стоит на полу кафе без опоры" loading="lazy">
+          <img data-story-img="1" src="img/feat-side.webp" alt="Ноутбук достают через боковую молнию" loading="lazy">
+          <img data-story-img="2" src="img/feat-pocket.webp" alt="Потайной карман на спинке рюкзака" loading="lazy">
+          <img data-story-img="3" src="img/gal-airport.webp" alt="Рюкзак закреплён на ручке чемодана" loading="lazy">
+          <div class="story__count"><b data-story-n>01</b><span>/ 04</span></div>
+        </div>
+      </div>
+
+      <ol class="story__steps">
+        <li class="step is-on" data-step="0">
+          <img class="step__img" src="img/feat-stand.webp" alt="" loading="lazy">
+          <span class="step__n">01</span>
+          <h3>Стоит сам. Буквально</h3>
+          <p>Формованное дно держит рюкзак вертикально — полный, пустой, с ноутбуком. Он не заваливается под стол в кафе, не ложится в лужу в метро и не требует, чтобы его прислоняли к ноге.</p>
+          <ul class="step__specs"><li>Каркасное дно из EVA</li><li>Прорезиненная подошва, моется за 10 секунд</li></ul>
+        </li>
+        <li class="step" data-step="1">
+          <img class="step__img" src="img/feat-side.webp" alt="" loading="lazy">
+          <span class="step__n">02</span>
+          <h3>Ноутбук — за две секунды</h3>
+          <p>Скидываете одну лямку, расстёгиваете боковую молнию — ноутбук в руках. На досмотре в аэропорту, в такси, на встрече. Отсек подвешен на 3 см над дном: если поставить рюкзак резко, удар примет дно, а не техника.</p>
+          <ul class="step__specs"><li>До 16″, отдельно от вещей</li><li>Подвешенный отсек с мягкими стенками</li></ul>
+        </li>
+        <li class="step" data-step="2">
+          <img class="step__img" src="img/feat-pocket.webp" alt="" loading="lazy">
+          <span class="step__n">03</span>
+          <h3>Карман, до которого не добраться чужим</h3>
+          <p>Паспорт, карты и телефон лежат в потайном кармане на спинке — он прижат к вашей пояснице. Снаружи его не видно, в толпе до него не дотянуться.</p>
+          <ul class="step__specs"><li>RFID-защита от считывания карт</li><li>Помещается паспорт в обложке и телефон 6,9″</li></ul>
+        </li>
+        <li class="step" data-step="3">
+          <img class="step__img" src="img/gal-airport.webp" alt="" loading="lazy">
+          <span class="step__n">04</span>
+          <h3>Садится на чемодан и не съезжает</h3>
+          <p>Широкая стропа на спинке надевается на ручку чемодана. По аэропорту вы идёте с одной свободной рукой и ровной спиной, а рюкзак едет сверху.</p>
+          <ul class="step__specs"><li>Стропа 9 см — не крутится на ручке</li><li>Не мешает потайному карману</li></ul>
+        </li>
+      </ol>
     </div>
-    <p class="lead" style="margin-top:28px">Мы не делаем рюкзак «на один сезон». Каждая деталь выбрана под ежедневную нагрузку, а не под фото в магазине.</p>
-  </div>
-</section>
 
-<section id="faq">
-  <div class="wrap">
-    <div class="eyebrow">Вопросы</div>
-    <h2>Частые вопросы</h2>
-    <div class="faq">
-      <details><summary>Влезет ли 16-дюймовый ноутбук?</summary><p>Да, отсек рассчитан на 16″ и фиксирует ноутбук внутри.</p></details>
-      <details><summary>Можно ли вернуть, если не подошёл?</summary><p>Да, в течение 30 дней с момента получения, без объяснения причин.</p></details>
-      <details><summary>Как долго доставка?</summary><p>1–2 дня по городам с курьером, 3–7 дней в регионы. Доставка бесплатная от 3 000 ₽.</p></details>
-      <details><summary>Что входит в гарантию?</summary><p>3 года на швы, молнии и фурнитуру. Если что-то сломалось, заменим.</p></details>
+    <!-- what fits -->
+    <div class="pack" data-pack>
+      <div class="pack__head">
+        <div>
+          <p class="eyebrow">Раскрывается на 180°</p>
+          <h3 class="h2">Открывается как чемодан. Вмещает больше, чем кажется</h3>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Что помещается">
+          <button class="tab is-on" role="tab" aria-selected="true" data-pack-tab="office">В офис</button>
+          <button class="tab" role="tab" aria-selected="false" data-pack-tab="gym">В зал</button>
+          <button class="tab" role="tab" aria-selected="false" data-pack-tab="trip">На выходные</button>
+        </div>
+      </div>
+      <div class="pack__body">
+        <div class="pack__media">
+          <img class="is-on" data-pack-img="office" src="img/pack-office.webp" alt="Рюкзак раскрыт, внутри вещи для офиса" loading="lazy">
+          <img data-pack-img="gym" src="img/pack-gym.webp" alt="Рюкзак раскрыт, внутри вещи для спортзала" loading="lazy">
+          <img data-pack-img="trip" src="img/pack-trip.webp" alt="Рюкзак раскрыт, внутри вещи на выходные" loading="lazy">
+        </div>
+        <div class="pack__info">
+          <div class="pack__panel is-on" data-pack-panel="office">
+            <div class="meter"><div class="meter__bar"><i style="--v:58%"></i></div><span>Занято <b>14 из 24 л</b></span></div>
+            <ul class="ticks">
+              <li>Ноутбук 16″ и зарядка</li><li>Блокнот А4 и папка</li><li>Ланч-бокс</li><li>Бутылка 0,75 л</li><li>Зонт и наушники</li><li>Ещё остаётся место под свитер</li>
+            </ul>
+          </div>
+          <div class="pack__panel" data-pack-panel="gym">
+            <div class="meter"><div class="meter__bar"><i style="--v:79%"></i></div><span>Занято <b>19 из 24 л</b></span></div>
+            <ul class="ticks">
+              <li>Кроссовки 44 размера в чехле</li><li>Форма и полотенце</li><li>Шейкер и бутылка</li><li>Косметичка</li><li>Ноутбук 14″ в своём отсеке</li><li>Мокрое — в отдельном кармане</li>
+            </ul>
+          </div>
+          <div class="pack__panel" data-pack-panel="trip">
+            <div class="meter"><div class="meter__bar"><i style="--v:100%"></i></div><span>Занято <b>24 из 24 л</b></span></div>
+            <ul class="ticks">
+              <li>3 футболки, свитер, бельё</li><li>Вторая пара обуви</li><li>Косметичка</li><li>Ноутбук и зарядки</li><li>Книга и очки</li><li>Всё видно сразу — подкладка оранжевая</li>
+            </ul>
+          </div>
+          <p class="pack__note">Оранжевая подкладка — не дизайн, а функция: на ярком фоне чёрные провода и ключи находятся за секунду, даже в полутёмном салоне.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="cta">
+<!-- ================= COMPARE ================= -->
+<section class="section section--tight" id="compare">
   <div class="wrap">
-    <h2>Один рюкзак, который работает на вас каждый день</h2>
-    <p class="lead">Доставка за 1–2 дня, возврат в течение 30 дней, гарантия 3 года.</p>
-    <a class="btn" href="#">Купить сейчас · 8 990 ₽</a>
+    <header class="shead shead--center">
+      <div>
+        <p class="eyebrow">Честное сравнение</p>
+        <h2>STOIK One и обычный рюкзак за те же деньги</h2>
+      </div>
+    </header>
+    <div class="cmp" data-reveal>
+      <div class="cmp__row cmp__row--head">
+        <div></div>
+        <div class="cmp__us"><span class="logo logo--sm">STOIK<sup>®</sup></span> One</div>
+        <div>Обычный городской рюкзак</div>
+      </div>
+      <div class="cmp__row"><div>Стоит без опоры</div><div class="cmp__us"><svg class="ok"><use href="#i-check"/></svg>Всегда, даже пустой</div><div><svg class="no"><use href="#i-cross"/></svg>Падает, как только отпустишь</div></div>
+      <div class="cmp__row"><div>Доступ к ноутбуку</div><div class="cmp__us"><svg class="ok"><use href="#i-check"/></svg>Сбоку, за 2 секунды</div><div><svg class="no"><use href="#i-cross"/></svg>Только сверху, через все вещи</div></div>
+      <div class="cmp__row"><div>Как открывается</div><div class="cmp__us"><svg class="ok"><use href="#i-check"/></svg>На 180°, как чемодан</div><div><svg class="no"><use href="#i-cross"/></svg>Колодец: нужное всегда на дне</div></div>
+      <div class="cmp__row"><div>Под дождём</div><div class="cmp__us"><svg class="ok"><use href="#i-check"/></svg>40 минут ливня — сухо</div><div><svg class="no"><use href="#i-cross"/></svg>Нужен чехол, который вечно дома</div></div>
+      <div class="cmp__row"><div>Документы и телефон</div><div class="cmp__us"><svg class="ok"><use href="#i-check"/></svg>Потайной карман на спинке</div><div><svg class="no"><use href="#i-cross"/></svg>Внешний карман на виду</div></div>
+      <div class="cmp__row"><div>Если порвётся</div><div class="cmp__us"><svg class="ok"><use href="#i-check"/></svg>Чиним бесплатно, без срока</div><div><svg class="no"><use href="#i-cross"/></svg>Гарантия 6–12 месяцев</div></div>
+      <div class="cmp__row"><div>Если не подошёл</div><div class="cmp__us"><svg class="ok"><use href="#i-check"/></svg>100 дней, даже после носки</div><div><svg class="no"><use href="#i-cross"/></svg>14 дней, только с бирками</div></div>
+    </div>
+    <div class="center"><button class="btn btn--dark btn--lg" data-buy><span>Купить сейчас</span><span class="btn__sep"></span><span>12 900 ₽</span><svg class="btn__arrow"><use href="#i-arrow"/></svg></button></div>
   </div>
 </section>
 
-<div class="sticky-buy"><b>8 990 ₽</b><a class="btn" href="#">Купить сейчас</a></div>
+<!-- ================= 03 REVIEWS ================= -->
+<section class="section section--paper2" id="reviews">
+  <div class="wrap">
+    <header class="shead">
+      <span class="shead__n">03</span>
+      <div>
+        <p class="eyebrow">Отзывы</p>
+        <h2>318 человек уже носят. Вот что они говорят</h2>
+      </div>
+    </header>
 
-<footer>© Urban 22 · Все права защищены</footer>
+    <div class="reviews">
+      <aside class="rsum">
+        <div class="rsum__score">4,9</div>
+        <div class="stars stars--lg" aria-label="4,9 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <p class="rsum__cap">на основе 318 отзывов с подтверждённой покупкой</p>
+        <ul class="bars">
+          <li><span>5</span><div><i style="--v:91%"></i></div><span>289</span></li>
+          <li><span>4</span><div><i style="--v:7.2%"></i></div><span>23</span></li>
+          <li><span>3</span><div><i style="--v:1.3%"></i></div><span>4</span></li>
+          <li><span>2</span><div><i style="--v:.4%"></i></div><span>1</span></li>
+          <li><span>1</span><div><i style="--v:.4%"></i></div><span>1</span></li>
+        </ul>
+        <div class="rsum__facts">
+          <div><b>97%</b><span>советуют друзьям</span></div>
+          <div><b>2%</b><span>возвращают за 100 дней</span></div>
+        </div>
+      </aside>
 
+      <div class="rlist">
+        <div class="filters" role="tablist" aria-label="Фильтр отзывов">
+          <button class="chip is-on" data-filter="all">Все</button>
+          <button class="chip" data-filter="photo">С фото</button>
+          <button class="chip" data-filter="city">Каждый день в городе</button>
+          <button class="chip" data-filter="travel">Поездки</button>
+          <button class="chip" data-filter="rain">Дождь</button>
+        </div>
+
+        <div class="rgrid" data-reviews>
+          <article class="rev" data-tags="photo city">
+            <header><img class="ava" src="img/av-1.webp" alt="" loading="lazy"><div><b>Артём К.</b><span>Москва · 28 ноября 2026</span></div><div class="stars" aria-label="5 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></header>
+            <h4>Перестал искать, куда его прислонить</h4>
+            <p>Ношу в офис каждый день четвёртый месяц. Главное открытие — он реально стоит. В переговорке, в лифте, у кассы. Мелочь, а раздражать перестало навсегда.</p>
+            <button class="rev__photo" data-zoom="img/rev-mirror.webp"><img src="img/rev-mirror.webp" alt="Фото покупателя: рюкзак в зеркале лифта" loading="lazy"></button>
+            <footer><span class="verified"><svg><use href="#i-check"/></svg>Покупка подтверждена</span><span>Цвет: Графит</span></footer>
+          </article>
+
+          <article class="rev" data-tags="photo rain city">
+            <header><img class="ava" src="img/av-3.webp" alt="" loading="lazy"><div><b>Дмитрий В.</b><span>Санкт-Петербург · 19 ноября 2026</span></div><div class="stars" aria-label="5 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></header>
+            <h4>Двадцать минут под ливнем. Макбук сухой</h4>
+            <p>Автобус не пришёл, зонта не было. Сам промок до нитки, внутри рюкзака — ни капли. Сфотографировал прямо на остановке, потому что не поверил.</p>
+            <button class="rev__photo" data-zoom="img/rev-wet.webp"><img src="img/rev-wet.webp" alt="Фото покупателя: мокрый рюкзак на остановке" loading="lazy"></button>
+            <footer><span class="verified"><svg><use href="#i-check"/></svg>Покупка подтверждена</span><span>Цвет: Графит</span></footer>
+          </article>
+
+          <article class="rev" data-tags="photo travel">
+            <header><img class="ava" src="img/av-2.webp" alt="" loading="lazy"><div><b>Марина Л.</b><span>Казань · 11 ноября 2026</span></div><div class="stars" aria-label="5 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></header>
+            <h4>Летаю только с ним — багаж больше не сдаю</h4>
+            <p>Четыре перелёта за осень. Под кресло встаёт без уговоров, паспорт в кармане на спине — не лезу в рюкзак на каждом контроле.</p>
+            <button class="rev__photo" data-zoom="img/rev-plane.webp"><img src="img/rev-plane.webp" alt="Фото покупателя: рюкзак под креслом самолёта" loading="lazy"></button>
+            <footer><span class="verified"><svg><use href="#i-check"/></svg>Покупка подтверждена</span><span>Цвет: Графит</span></footer>
+          </article>
+
+          <article class="rev" data-tags="city">
+            <header><span class="ava ava--txt">ПН</span><div><b>Павел Н.</b><span>Екатеринбург · 2 ноября 2026</span></div><div class="stars" aria-label="5 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></header>
+            <h4>Про ремонт — не маркетинг</h4>
+            <p>Зацепил лямку дверью машины, надорвал строчку. Написал в поддержку без особой надежды. Курьер забрал, через шесть дней вернули зашитый, денег не взяли. Теперь советую всем.</p>
+            <footer><span class="verified"><svg><use href="#i-check"/></svg>Покупка подтверждена</span><span>Цвет: Хвоя</span></footer>
+          </article>
+
+          <article class="rev" data-tags="photo travel">
+            <header><img class="ava" src="img/av-4.webp" alt="" loading="lazy"><div><b>Ольга С.</b><span>Новосибирск · 27 октября 2026</span></div><div class="stars" aria-label="5 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></header>
+            <h4>Три дня в Питере с одним рюкзаком</h4>
+            <p>Раскрывается целиком — собираю как чемодан, а не утрамбовываю сверху. И оранжевая подкладка гениальна: зарядку вижу сразу.</p>
+            <button class="rev__photo" data-zoom="img/rev-bed.webp"><img src="img/rev-bed.webp" alt="Фото покупателя: раскрытый рюкзак на кровати" loading="lazy"></button>
+            <footer><span class="verified"><svg><use href="#i-check"/></svg>Покупка подтверждена</span><span>Цвет: Графит</span></footer>
+          </article>
+
+          <article class="rev" data-tags="city">
+            <header><img class="ava" src="img/av-6.webp" alt="" loading="lazy"><div><b>Елена Р.</b><span>Самара · 20 октября 2026</span></div><div class="stars" aria-label="4 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="off"><use href="#i-star"/></svg></div></header>
+            <h4>Отличный, но карман под бутылку тесноват</h4>
+            <p>Термос на литр в боковой карман не влез, только бутылка 0,75. В остальном — лучший рюкзак, что у меня был: лёгкий и спина не потеет.</p>
+            <div class="rev__reply"><b>Ответ STOIK</b>Елена, спасибо! Карман рассчитан на диаметр до 8 см. Литровый термос удобно встаёт внутрь, в эластичный держатель у стенки.</div>
+            <footer><span class="verified"><svg><use href="#i-check"/></svg>Покупка подтверждена</span><span>Цвет: Песок</span></footer>
+          </article>
+
+          <article class="rev" data-tags="photo city">
+            <header><img class="ava" src="img/av-5.webp" alt="" loading="lazy"><div><b>Илья М.</b><span>Краснодар · 14 октября 2026</span></div><div class="stars" aria-label="5 из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></header>
+            <h4>Стоит сам. Проверено корги</h4>
+            <p>Бублик пытался уронить его неделю и сдался. Беру и на работу, и на прогулки: в боковой карман входит складная миска.</p>
+            <button class="rev__photo" data-zoom="img/rev-dog.webp"><img src="img/rev-dog.webp" alt="Фото покупателя: рюкзак и корги в прихожей" loading="lazy"></button>
+            <footer><span class="verified"><svg><use href="#i-check"/></svg>Покупка подтверждена</span><span>Цвет: Графит</span></footer>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 GALLERY ================= -->
+<section class="section" id="gallery">
+  <div class="wrap">
+    <header class="shead">
+      <span class="shead__n">04</span>
+      <div>
+        <p class="eyebrow">Фото</p>
+        <h2>Как он выглядит в&nbsp;жизни, а&nbsp;не в&nbsp;студии</h2>
+      </div>
+      <p class="shead__lead">Нажмите на любой кадр, чтобы рассмотреть детали.</p>
+    </header>
+  </div>
+  <div class="gal" data-gallery>
+    <button class="gal__i gal__i--wide" data-zoom="img/gal-bike.webp" data-cap="На работу на велосипеде: сидит плотно, не болтается"><img src="img/gal-bike.webp" alt="Мужчина едет на велосипеде с рюкзаком STOIK" loading="lazy"><span>По дороге на работу</span></button>
+    <button class="gal__i gal__i--tall" data-zoom="img/gal-rain.webp" data-cap="Дождь в городе: зонт не обязателен"><img src="img/gal-rain.webp" alt="Девушка идёт под дождём с рюкзаком STOIK" loading="lazy"><span>Под дождём</span></button>
+    <button class="gal__i" data-zoom="img/gal-cafe.webp" data-cap="В кафе: стоит рядом и не занимает стул"><img src="img/gal-cafe.webp" alt="Рюкзак STOIK рядом со столиком в кафе" loading="lazy"><span>В кафе</span></button>
+    <button class="gal__i gal__i--tall" data-zoom="img/gal-metro.webp" data-cap="В метро: 16 см в глубину, никого не задевает"><img src="img/gal-metro.webp" alt="Мужчина в метро с рюкзаком STOIK" loading="lazy"><span>В метро</span></button>
+    <button class="gal__i" data-zoom="img/feat-stand.webp" data-cap="Каркасное дно держит рюкзак вертикально"><img src="img/feat-stand.webp" alt="Рюкзак STOIK стоит на полу" loading="lazy"><span>Стоит сам</span></button>
+    <button class="gal__i gal__i--wide" data-zoom="img/gal-peak.webp" data-cap="На выходных: 24 литров хватает на день в горах"><img src="img/gal-peak.webp" alt="Рюкзак STOIK на скале на рассвете" loading="lazy"><span>На выходных</span></button>
+    <button class="gal__i gal__i--tall" data-zoom="img/gal-airport.webp" data-cap="В аэропорту: садится на ручку чемодана"><img src="img/gal-airport.webp" alt="Рюкзак STOIK на чемодане в аэропорту" loading="lazy"><span>В аэропорту</span></button>
+  </div>
+</section>
+
+<!-- ================= SPECS ================= -->
+<section class="section section--tight" id="specs">
+  <div class="wrap specs">
+    <div class="specs__fig" data-reveal>
+      <div class="dim">
+        <img src="img/hero-graphite.webp" data-dim-img alt="Габариты рюкзака STOIK One" loading="lazy">
+        <span class="dim__h"><i></i><b>46 см</b></span>
+        <span class="dim__w"><i></i><b>30 см</b></span>
+        <span class="dim__d"><b>глубина 16 см</b></span>
+      </div>
+      <p class="specs__fit">Садится по спине при росте 160–195 см</p>
+    </div>
+    <div class="specs__list">
+      <p class="eyebrow">Характеристики</p>
+      <h2>Всё, что нужно знать, без&nbsp;воды</h2>
+      <dl class="dl">
+        <div><dt>Объём</dt><dd>24 л</dd></div>
+        <div><dt>Размеры</dt><dd>46 × 30 × 16 см</dd></div>
+        <div><dt>Вес</dt><dd>980 г</dd></div>
+        <div><dt>Ноутбук</dt><dd>до 16″ (отсек 38 × 27 см)</dd></div>
+        <div><dt>Ткань</dt><dd>баллистический нейлон 1050D, водоотталкивающая пропитка</dd></div>
+        <div><dt>Подкладка</dt><dd>переработанный полиэстер 210D, оранжевая</dd></div>
+        <div><dt>Молнии</dt><dd>YKK, влагозащитные, с замками под пальцы в перчатках</dd></div>
+        <div><dt>Дно</dt><dd>формованный EVA, прорезиненное покрытие</dd></div>
+        <div><dt>Карманы</dt><dd>9, включая потайной с RFID-защитой</dd></div>
+        <div><dt>Нагрузка</dt><dd>до 15 кг</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GUARANTEES ================= -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="promise">
+      <article data-reveal><svg><use href="#i-return"/></svg><h3>100 дней на возврат</h3><p>Носите в дождь, в метро, в отпуск. Если не ваше — заберём курьером и вернём всю сумму. Причину объяснять не нужно.</p></article>
+      <article data-reveal><svg><use href="#i-wrench"/></svg><h3>Ремонт бесплатно, без срока</h3><p>Молнии, швы, стропы, пряжки. Сломалось через год или через десять — чиним за свой счёт и оплачиваем доставку в обе стороны.</p></article>
+      <article data-reveal><svg><use href="#i-truck"/></svg><h3>Доставка 1–3 дня</h3><p>Курьером или в пункт выдачи по всей России — бесплатно. Примерка при получении: не понравился — просто не забирайте.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section section--tight" id="faq">
+  <div class="wrap faq">
+    <div class="faq__head">
+      <p class="eyebrow">Вопросы</p>
+      <h2>Коротко о&nbsp;том, что спрашивают перед покупкой</h2>
+      <p class="muted">Не нашли ответ? Напишите в чат — отвечаем в течение 10 минут с 9 до 21.</p>
+    </div>
+    <div class="faq__list">
+      <details open><summary>Мой ноутбук 16″ точно влезет?<span class="pm"></span></summary><div><p>Да. Отсек 38 × 27 см: в него входят MacBook Pro 16″ и большинство ноутбуков 15,6″ в чехле. Игровые модели толще 2,7 см лучше проверить по размерам — напишите нам модель, подскажем.</p></div></details>
+      <details><summary>Насколько он на самом деле водонепроницаемый?<span class="pm"></span></summary><div><p>Он выдерживает сильный дождь: в тесте — 40 минут под ливнем без воды внутри. Но это не гермомешок: полностью погружать в воду нельзя. Для города, велосипеда и походов выходного дня защиты хватает с запасом.</p></div></details>
+      <details><summary>Пустят ли с ним в самолёт как с ручной кладью?<span class="pm"></span></summary><div><p>46 × 30 × 16 см проходят по нормам ручной клади большинства авиакомпаний и встают под кресло. У лоукостеров с самыми жёсткими тарифами проверяйте габариты своего билета.</p></div></details>
+      <details><summary>На какой рост он рассчитан?<span class="pm"></span></summary><div><p>На 160–195 см. Лямки регулируются в широком диапазоне, нагрудный ремень двигается по высоте. Если сядет не так — у вас 100 дней, чтобы вернуть.</p></div></details>
+      <details><summary>Как за ним ухаживать?<span class="pm"></span></summary><div><p>Протирать влажной тканью. Дно моется под краном. В стиральную машину не нужно: пропитка живёт дольше при ручном уходе. Раз в пару лет её можно обновить спреем — пришлём бесплатно.</p></div></details>
+      <details><summary>Что именно покрывает бесплатный ремонт?<span class="pm"></span></summary><div><p>Всё, что ломается от использования: швы, молнии, стропы, пряжки, подкладку. Не покрывает потерю и намеренные повреждения. Срок не ограничен.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final" id="buy">
+  <img class="final__bg" src="img/cta.webp" alt="" loading="lazy">
+  <div class="final__in">
+    <p class="eyebrow">STOIK One · 24 л</p>
+    <h2>Возьмите рюкзак, который стоит на&nbsp;своём</h2>
+    <p class="final__lead">Сто дней, чтобы убедиться. Вся жизнь, чтобы носить.</p>
+    <div class="final__row">
+      <button class="btn btn--accent btn--xl" data-buy><span>Купить сейчас</span><span class="btn__sep"></span><span>12 900 ₽</span><svg class="btn__arrow"><use href="#i-arrow"/></svg></button>
+      <p>или 4 платежа по 3 225 ₽<br>Бесплатная доставка за 1–3 дня</p>
+    </div>
+    <ul class="final__trust">
+      <li><svg><use href="#i-check"/></svg>100 дней на возврат</li>
+      <li><svg><use href="#i-check"/></svg>Ремонт бесплатно всегда</li>
+      <li><svg><use href="#i-check"/></svg>Оплата при получении</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <span class="logo">STOIK<sup>®</sup></span>
+    <p>Концепт-лендинг. Товар, цены и отзывы вымышлены, фотографии сгенерированы.</p>
+    <a href="v1/">Первая версия страницы →</a>
+  </div>
+</footer>
+
+<!-- sticky buy bar -->
+<div class="buybar" data-buybar aria-hidden="true">
+  <img src="img/hero-graphite.webp" data-thumb alt="">
+  <div class="buybar__txt"><b>STOIK One · <span data-color-name>Графит</span></b><span>12 900 ₽ · доставка бесплатно</span></div>
+  <button class="btn btn--accent" data-buy tabindex="-1">Купить сейчас</button>
+</div>
+
+<!-- order drawer -->
+<div class="drawer" data-drawer aria-hidden="true">
+  <div class="drawer__scrim" data-drawer-close></div>
+  <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <header class="drawer__head">
+      <h2 id="drawer-title">Ваш заказ</h2>
+      <button class="iconbtn" data-drawer-close aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button>
+    </header>
+
+    <form class="drawer__body" data-order novalidate>
+      <div class="oitem">
+        <div class="oitem__img"><img src="img/hero-graphite.webp" data-thumb alt=""></div>
+        <div class="oitem__info">
+          <b>STOIK One, 24 л</b>
+          <span>Цвет: <span data-color-name>Графит</span></span>
+          <div class="swatches swatches--sm" role="radiogroup" aria-label="Цвет">
+            <button type="button" class="swatch is-on" role="radio" aria-checked="true" data-color="graphite" style="--sw:#2b2b2d" aria-label="Графит"></button>
+            <button type="button" class="swatch" role="radio" aria-checked="false" data-color="sand" style="--sw:#c9b89b" aria-label="Песок"></button>
+            <button type="button" class="swatch" role="radio" aria-checked="false" data-color="forest" style="--sw:#3d4a3a" aria-label="Хвоя"></button>
+          </div>
+        </div>
+        <div class="qty" aria-label="Количество">
+          <button type="button" data-qty="-1" aria-label="Меньше"><svg><use href="#i-minus"/></svg></button>
+          <output data-qty-out>1</output>
+          <button type="button" data-qty="1" aria-label="Больше"><svg><use href="#i-plus"/></svg></button>
+        </div>
+      </div>
+
+      <fieldset class="opts">
+        <legend>Доставка</legend>
+        <label class="opt"><input type="radio" name="delivery" value="courier" checked><span><b>Курьером до двери</b><small>1–3 дня · примерка при получении</small></span><em>0 ₽</em></label>
+        <label class="opt"><input type="radio" name="delivery" value="pickup"><span><b>В пункт выдачи</b><small>1–3 дня · 14 000 пунктов по России</small></span><em>0 ₽</em></label>
+      </fieldset>
+
+      <fieldset class="fields">
+        <legend>Куда и кому</legend>
+        <label class="field"><span>Имя</span><input name="name" autocomplete="name" required placeholder="Как к вам обращаться"></label>
+        <label class="field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 900 000-00-00"></label>
+        <label class="field"><span>Город</span><input name="city" autocomplete="address-level2" required placeholder="Например, Казань"></label>
+      </fieldset>
+
+      <div class="sum">
+        <div><span>Товар</span><span data-sum-goods>12 900 ₽</span></div>
+        <div><span>Доставка</span><span>бесплатно</span></div>
+        <div class="sum__total"><span>Итого</span><b data-sum-total>12 900 ₽</b></div>
+        <p>Оплата при получении или частями — выберете у курьера.</p>
+      </div>
+
+      <div class="drawer__foot">
+        <button class="btn btn--accent btn--lg btn--block" type="submit"><span>Оформить заказ</span><span class="btn__sep"></span><span data-sum-total>12 900 ₽</span><svg class="btn__arrow"><use href="#i-arrow"/></svg></button>
+        <p class="drawer__note">Это демо: данные никуда не отправляются.</p>
+      </div>
+    </form>
+
+    <div class="drawer__done" data-done hidden>
+      <div class="done__mark"><svg><use href="#i-check"/></svg></div>
+      <h3>Заказ <span data-order-no>ST-48213</span> принят</h3>
+      <p><span data-done-name></span>перезвоним в течение 15 минут, чтобы уточнить адрес и время доставки.</p>
+      <p class="muted">Это демо-страница: на самом деле заказ не создан.</p>
+      <button class="btn btn--dark btn--block" data-drawer-close>Вернуться на страницу</button>
+    </div>
+  </aside>
+</div>
+
+<!-- lightbox -->
+<div class="lb" data-lb aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+  <button class="iconbtn lb__close" data-lb-close aria-label="Закрыть"><svg><use href="#i-cross"/></svg></button>
+  <button class="iconbtn lb__nav lb__nav--prev" data-lb-prev aria-label="Предыдущее фото"><svg><use href="#i-arrow"/></svg></button>
+  <figure><img data-lb-img alt=""><figcaption data-lb-cap></figcaption></figure>
+  <button class="iconbtn lb__nav lb__nav--next" data-lb-next aria-label="Следующее фото"><svg><use href="#i-arrow"/></svg></button>
+</div>
+
+<script src="js/app.js" defer></script>
 </body>
 </html>
