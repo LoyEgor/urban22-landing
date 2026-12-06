@@ -1,0 +1,13 @@
+BROWSER_FAILURE route=chatgpt-web account=rawilimo code=4 shot=/Users/egorloy/.chatgpt-web/failures/20261206T125929Z-rawilimo-76864.png reason=ChatGPT shows rawilimo signed out and its profile holds no Google session to sign back in with; run: codexb web rawilimo
+dest=/Users/egorloy/.cache/chats-app/no-project/assets/review-1.png
+size=1254x1254
+format=png
+account=egbogd
+session=6b155c33-2074-83eb-bbb2-ff0619bd5318
+job=20261206T125924Z-75849
+route=web
+phases={"lock":5.5,"browser":5.66,"page":6.22,"sent":8.99,"media":44.93,"saved":45.1}
+model=gpt-image model_caps=unknown verified=gpt-image-2
+aspect=1:1 achieved=1.000 fit=ok
+composite=skipped reason=new-generation
+edit_depth=0 root=/Users/egorloy/.cache/chats-app/no-project/assets/review-1.png

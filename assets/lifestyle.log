@@ -1,0 +1,12 @@
+dest=/Users/egorloy/.cache/chats-app/no-project/assets/lifestyle.png
+size=1122x1402
+format=png
+account=com
+session=6b155c34-51a8-83ed-b396-4f9d8f130a14
+job=20261206T125924Z-75848
+route=web
+phases={"lock":0.04,"browser":5.23,"page":5.4,"sent":8.35,"media":32.46,"saved":32.57}
+model=gpt-image model_caps=unknown verified=gpt-image-2
+aspect=4:5 achieved=0.800 fit=ok
+composite=skipped reason=new-generation
+edit_depth=0 root=/Users/egorloy/.cache/chats-app/no-project/assets/lifestyle.png

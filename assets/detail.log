@@ -1,0 +1,12 @@
+dest=/Users/egorloy/.cache/chats-app/no-project/assets/detail.png
+size=1448x1086
+format=png
+account=notcom
+session=6b155c33-54a4-83eb-89d9-28ddb3089cf9
+job=20261206T125924Z-75847
+route=web
+phases={"lock":0.05,"browser":4.84,"page":5.51,"sent":9.12,"media":39.1,"saved":39.23}
+model=gpt-image model_caps=unknown verified=gpt-image-2
+aspect=4:3 achieved=1.333 fit=ok
+composite=skipped reason=new-generation
+edit_depth=0 root=/Users/egorloy/.cache/chats-app/no-project/assets/detail.png

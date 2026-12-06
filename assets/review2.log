@@ -1,0 +1,12 @@
+dest=/Users/egorloy/.cache/chats-app/no-project/assets/review-2.png
+size=1254x1254
+format=png
+account=borodatch
+session=6b155c32-8494-83ed-9186-cad1dfd011c9
+job=20261206T125924Z-75850
+route=web
+phases={"lock":0.05,"browser":4.61,"page":5.39,"sent":8.33,"media":32.32,"saved":32.45}
+model=gpt-image model_caps=unknown verified=gpt-image-2
+aspect=1:1 achieved=1.000 fit=ok
+composite=skipped reason=new-generation
+edit_depth=0 root=/Users/egorloy/.cache/chats-app/no-project/assets/review-2.png
